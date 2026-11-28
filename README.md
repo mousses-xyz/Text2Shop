@@ -43,3 +43,7 @@ docker compose up -d
 ```
 
 That's it! You will be able to immediately access your container at your configured URL.
+
+## GitHub Pages
+
+The app is also available at <https://text2shop.mousses.xyz>.
