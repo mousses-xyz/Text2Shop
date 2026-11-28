@@ -46,18 +46,4 @@ That's it! You will be able to immediately access your container at your configu
 
 ## GitHub Pages
 
-The app is a static Vite build, so it can also be hosted on GitHub Pages without a server. Pushing to `develop` runs the `Deploy to GitHub Pages` workflow and publishes the site. The Docker deployment above is unaffected; both deployments use the same build.
-
-Enable Pages once per repository and set its source to GitHub Actions:
-
-```bash
-gh api --method POST repos/mousses-xyz/Text2Shop/pages -f build_type=workflow
-```
-
-If Pages has already been enabled, update it instead:
-
-```bash
-gh api --method PUT repos/mousses-xyz/Text2Shop/pages -f build_type=workflow
-```
-
-The site will be published at <https://mousses-xyz.github.io/Text2Shop/>.
+The app is also available at <https://text2shop.mousses.xyz>.
