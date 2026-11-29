@@ -1,13 +1,16 @@
 .app {
-  min-height: 100vh;
+  flex: 1;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   max-width: 600px;
   margin: 0 auto;
   width: 100%;
+  overflow: hidden;
 }
 
 .header {
+  flex-shrink: 0;
   background: #4a90a4;
   color: white;
   padding: 1rem;
@@ -35,6 +38,7 @@
 
 .main {
   flex: 1;
+  min-height: 0;
   padding: 1rem;
   display: flex;
   flex-direction: column;
@@ -46,11 +50,12 @@
   flex-direction: column;
   gap: 1rem;
   flex: 1;
+  min-height: 0;
 }
 
 .text-input {
   flex: 1;
-  min-height: 300px;
+  min-height: 0;
   padding: 1rem;
   font-size: 1rem;
   font-family: inherit;
@@ -72,6 +77,7 @@
 .input-actions {
   display: flex;
   gap: 0.75rem;
+  flex-shrink: 0;
 }
 
 /* Buttons */
@@ -126,6 +132,7 @@
   flex-direction: column;
   gap: 1rem;
   flex: 1;
+  min-height: 0;
 }
 
 .checklist {
@@ -134,6 +141,10 @@
   flex-direction: column;
   gap: 0.5rem;
   flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .checklist-item {
@@ -141,6 +152,7 @@
   border-radius: 8px;
   display: flex;
   align-items: center;
+  flex-shrink: 0;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
   transition: transform 0.15s, box-shadow 0.15s;
 }
@@ -231,6 +243,7 @@
   gap: 0.5rem;
   padding-top: 0.5rem;
   border-top: 1px solid #eee;
+  flex-shrink: 0;
 }
 
 .list-actions .btn {
@@ -255,7 +268,7 @@
   }
 
   .text-input {
-    min-height: 250px;
+    min-height: 0;
   }
 
   .input-actions {

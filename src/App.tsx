@@ -9,6 +9,11 @@ interface ChecklistItem {
 
 const STORAGE_KEY = 'text2shop-items'
 
+// Avoid popping the on-screen keyboard on load on touch devices, where it
+// covers the action buttons and forces the page to scroll.
+const isTouchDevice =
+  typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches
+
 function parseText(input: string): string[] {
   const lines = input
     .split(/[\n\r]+/)
@@ -158,7 +163,7 @@ or
 - Apples
 - Bananas
 - Oranges"
-              autoFocus
+              autoFocus={!isTouchDevice}
             />
             <div className="input-actions">
               <button
